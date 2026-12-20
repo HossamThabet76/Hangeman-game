@@ -1,0 +1,271 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap'); */
+*{
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth; 
+}
+.game{
+    width: 1000px;
+    height: 600px;
+    margin: 30px auto;
+    background-color: #eee;
+}
+.title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.title .kind-word{
+    color: red;
+    display: inline-block;
+}
+.content{
+    display: flex;
+    justify-content: space-between;
+}
+.man{
+    width: calc(500px - 40px);
+    height: 200px;
+    margin: 20px;
+    background-color: white;
+    position: relative;
+}
+.man div{
+    display: none;
+}
+.man div:first-child{
+    width: 2px;
+    height: 170px;
+    background-color: black;
+    position: absolute;
+    top: 50%;
+    left: 40%;
+    transform: translate(-50%,-50%);
+}
+.man div:nth-child(2){
+    width: 40px;
+    height: 2px;
+    background-color: black;
+    position: absolute;
+    top: 92%;
+    left: 40%;
+    transform: translate(-50%,-50%);
+}
+.man div:nth-child(3){
+    width: 93.5px;
+    height: 2px;
+    background-color: black;
+    position: absolute;
+    top: 12%;
+    left: 40%;
+}
+.man div:nth-child(4){
+    width: 2px;
+    height: 120px;
+    background-color: black;
+    position: absolute;
+    top: 13%;
+    left: 60%;
+}
+.man div:nth-child(5){
+    width: 40px;
+    height: 2px;
+    background-color: black;
+    position: absolute;
+    top: 57%;
+    left: 59%;
+    transform: rotate(135deg);
+}
+.man div:nth-child(6){
+    width: 40px;
+    height: 2px;
+    background-color: black;
+    position: absolute;
+    top: 57%;
+    left: 53%;
+    transform: rotate(45deg);
+}
+.man div:nth-child(7){
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: white;
+    border: 1px solid black;
+    position: absolute;
+    top: 24%;
+    left: 56.5%;
+    transform: rotate(45deg);
+}
+.man div:nth-child(8){
+    width: 44px;
+    height:44px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 2px dashed black;
+    position: absolute;
+    top: 21%;
+    left: 55.1%;
+    transform: rotate(45deg);
+}
+.letters{
+    background-color: white;
+    width: calc(500px - 40px);
+    height: 200px;
+    padding: 20px;
+    margin: 20px;
+    display: flex;
+    gap: 13px;
+    flex-wrap: wrap;
+}
+.letters button{
+    background-color: rgb(6, 194, 166);
+    color: white;
+    width: 35px;
+    height: 40px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: .4s;
+}
+.letters button:hover{
+    background-color: rgb(7, 222, 190);
+}
+.result{
+    width: calc(100% - 40px);
+    height: 100px;
+    background-color: white;
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.result .letter{
+    width: 30px;
+    height: 30px;
+    /* background-color: #eee; */
+    border-bottom: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 22px;
+}
+.game-over{
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    background-color: rgba(255, 0, 0, 0.833);
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    font-weight: bold;
+    color: white;
+    display: none;
+}
+.game-over div{
+    margin: 15px 0;
+}
+.again{
+    background-color: rgb(0, 81, 255);
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 25px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: .4s;
+}
+.again:hover{
+    background-color: rgb(0, 149, 255);
+}
+@media(max-width:1025px){
+    .game{
+        width: 800px;
+        height: 600px;
+    }
+    .letters{
+        width: calc(300px - 40px);
+        gap: 8px;
+    }
+    .letters button{
+        width: 30px;
+        height: 27px;
+        font-size: 18px;
+    }
+}
+@media(max-width:810px){
+    .game{
+        width:100%;
+        height: 700px;
+        margin: 0;
+    }
+    .content{
+        flex-direction: column;
+        align-items: center;
+    }
+    .letters{
+        width: calc(100% - 40px);
+        height: 110px;
+        gap: 12px;
+    }
+    .letters button{
+        width: 30px;
+        height: 30px;
+        font-size: 18px;
+    }
+    .game-over{
+        font-size: 30px;
+    }
+}
+@media(max-width:650px){
+    .letters{
+        height: 150px;
+    }
+}
+@media(max-width:520px){
+    .man{
+        width: 280px;
+    }
+    .letters button{
+        width: 27px;
+        height: 27px;
+        font-size: 18px;
+    }
+    .man div:nth-child(4){
+        left: 73%;
+    }
+    .man div:nth-child(5){
+        left: 71%;
+    }
+    .man div:nth-child(6){
+        left: 61.5%;
+    }
+    .man div:nth-child(7){
+        left: 68%;
+    }
+    .man div:nth-child(8){
+        left: 65.5%;
+    }
+}
+@media(max-width:440px){
+    .letters{
+        height: 200px;
+    }
+}
+@media(max-width:370px){
+    .game-over{
+        font-size: 25px;
+    }
+    .letters{
+        height: 220px;
+    }
+}

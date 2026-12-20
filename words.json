@@ -1,0 +1,170 @@
+{
+    "people": [
+        "hossam", "ahmed", "mohamed", "ali", "omar", "kareem",
+        "mahmoud", "youssef", "ibrahim", "mustafa", "amr", "ziad",
+        "doaa", "sara", "nour", "mariam", "salma", "habiba",
+        "menna", "aya", "farida", "yara", "jana", "malak",
+        "hatem", "hazem", "thabet", "mostafa", "tarek", "ramy"
+    ],
+
+    "programming": [
+        "javascript", "python", "typescript", "java", "cplusplus",
+        "html", "css", "react", "angular", "vue", "nodejs",
+        "express", "mongodb", "mysql", "postgresql", "firebase",
+        "bootstrap", "tailwind", "sass", "webpack", "vite",
+        "git", "github", "linux", "docker", "kubernetes",
+        "algorithm", "database", "compiler", "function"
+    ],
+
+    "countries": [
+        "egypt", "france", "italy", "germany", "spain", "portugal",
+        "brazil", "argentina", "mexico", "canada", "america",
+        "japan", "china", "india", "pakistan", "turkey",
+        "morocco", "algeria", "tunisia", "libya", "sudan",
+        "qatar", "kuwait", "bahrain", "oman", "jordan",
+        "lebanon", "iraq", "syria", "australia"
+    ],
+
+    "animals": [
+        "elephant", "giraffe", "lion", "tiger", "leopard",
+        "cheetah", "monkey", "gorilla", "zebra", "horse",
+        "donkey", "rabbit", "hamster", "squirrel", "kangaroo",
+        "crocodile", "alligator", "dolphin", "whale", "shark",
+        "octopus", "penguin", "eagle", "parrot", "flamingo",
+        "turtle", "tortoise", "snake", "butterfly", "spider"
+    ],
+
+    "fruits": [
+        "apple", "banana", "orange", "mango", "watermelon",
+        "strawberry", "blueberry", "raspberry", "pineapple",
+        "grape", "cherry", "peach", "apricot", "plum",
+        "lemon", "coconut", "avocado", "papaya", "kiwi",
+        "pomegranate", "fig", "guava", "melon", "pear"
+    ],
+
+    "vegetables": [
+        "potato", "tomato", "cucumber", "carrot", "onion",
+        "garlic", "lettuce", "cabbage", "broccoli", "spinach",
+        "pepper", "eggplant", "zucchini", "pumpkin", "radish",
+        "beetroot", "celery", "cauliflower", "peas", "corn"
+    ],
+
+    "food": [
+        "pizza", "burger", "sandwich", "spaghetti", "lasagna",
+        "pancake", "waffle", "omelette", "chocolate", "popcorn",
+        "cheesecake", "icecream", "hamburger", "hotdog",
+        "croissant", "doughnut", "biscuit", "pudding",
+        "macaroni", "noodles", "falafel", "shawarma",
+        "koshary", "molokhia", "kofta", "baklava"
+    ],
+
+    "sports": [
+        "football", "basketball", "volleyball", "handball",
+        "tennis", "badminton", "swimming", "running",
+        "wrestling", "boxing", "karate", "taekwondo",
+        "gymnastics", "cycling", "baseball", "cricket",
+        "hockey", "golf", "archery", "weightlifting",
+        "marathon", "surfing", "skating", "fencing"
+    ],
+
+    "technology": [
+        "computer", "keyboard", "monitor", "processor",
+        "motherboard", "smartphone", "headphones", "bluetooth",
+        "internet", "website", "software", "hardware",
+        "application", "operating", "network", "server",
+        "browser", "firewall", "password", "encryption",
+        "artificial", "intelligence", "robot", "satellite",
+        "wireless", "microchip"
+    ],
+
+    "school": [
+        "teacher", "student", "classroom", "homework",
+        "notebook", "pencil", "eraser", "ruler",
+        "backpack", "blackboard", "dictionary", "calculator",
+        "mathematics", "chemistry", "biology", "physics",
+        "geography", "history", "literature", "grammar",
+        "examination", "university", "library", "science"
+    ],
+
+    "professions": [
+        "doctor", "engineer", "teacher", "programmer",
+        "developer", "designer", "architect", "mechanic",
+        "electrician", "accountant", "journalist", "photographer",
+        "scientist", "astronaut", "firefighter", "policeman",
+        "dentist", "surgeon", "pharmacist", "chef",
+        "pilot", "lawyer", "nurse", "veterinarian"
+    ],
+
+    "transportation": [
+        "airplane", "helicopter", "motorcycle", "bicycle",
+        "submarine", "spaceship", "ambulance", "train",
+        "aircraft", "scooter", "truck", "tractor",
+        "sailboat", "yacht", "ferry", "tram",
+        "metro", "bus", "taxi", "minibus"
+    ],
+
+    "body": [
+        "shoulder", "elbow", "forehead", "eyebrow",
+        "eyelash", "stomach", "stomach", "finger",
+        "thumb", "ankle", "wrist", "knee",
+        "neck", "chest", "backbone", "muscle",
+        "skeleton", "tongue", "cheek", "chin"
+    ],
+
+    "clothes": [
+        "jacket", "trousers", "sweater", "hoodie",
+        "sneakers", "sandals", "slippers", "uniform",
+        "necklace", "bracelet", "earrings", "sunglasses",
+        "raincoat", "scarf", "gloves", "shorts",
+        "jeans", "socks", "suit", "pajamas"
+    ],
+
+    "weather": [
+        "sunshine", "rainstorm", "thunder", "lightning",
+        "rainbow", "snowfall", "blizzard", "hurricane",
+        "tornado", "breeze", "humidity", "temperature",
+        "cloudy", "sunny", "windy", "freezing",
+        "drought", "monsoon", "forecast", "snowflake"
+    ],
+
+    "space": [
+        "universe", "galaxy", "planet", "asteroid",
+        "meteor", "comet", "satellite", "astronaut",
+        "telescope", "gravity", "blackhole", "nebula",
+        "mercury", "venus", "earth", "mars",
+        "jupiter", "saturn", "uranus", "neptune",
+        "milkyway", "eclipse", "spaceship", "orbit"
+    ],
+
+    "house": [
+        "bedroom", "bathroom", "kitchen", "balcony",
+        "furniture", "wardrobe", "cupboard", "refrigerator",
+        "microwave", "television", "bookshelf", "armchair",
+        "sofa", "curtain", "carpet", "pillow",
+        "blanket", "mattress", "ceiling", "staircase"
+    ],
+
+    "colors": [
+        "red", "blue", "green", "yellow", "orange",
+        "purple", "violet", "indigo", "pink", "brown",
+        "black", "white", "gray", "silver", "gold",
+        "turquoise", "magenta", "crimson", "maroon",
+        "beige", "cyan", "olive"
+    ],
+
+    "movies": [
+        "titanic", "avatar", "inception", "interstellar",
+        "gladiator", "jaws", "frozen", "coco",
+        "up", "insideout", "batman", "superman",
+        "spiderman", "ironman", "avengers", "jumanji",
+        "transformers", "rocky", "matrix", "joker"
+    ],
+
+    "music": [
+        "guitar", "piano", "violin", "drums",
+        "trumpet", "saxophone", "flute", "keyboard",
+        "melody", "rhythm", "harmony", "concert",
+        "orchestra", "symphony", "microphone", "headphones",
+        "composer", "musician", "instrument", "songwriter"
+    ]
+}
