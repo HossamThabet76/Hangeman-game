@@ -3,7 +3,7 @@ let button=document.createElement('button')
 letters.innerHTML=''
 for(let i=65;i<=90;i++)
     letters.innerHTML+=(`<button>${String.fromCharCode(i)}</button>`)
-fetch('/words.json')
+fetch('./words.json')
     .then(res=>{
         return res.json()
     })
